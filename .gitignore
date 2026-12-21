@@ -1,0 +1,14 @@
+build/
+target/
+coverage_report/
+coverage/
+.vscode/
+*.gcda
+*.gcno
+*.profraw
+*.profdata
+*.tmp
+*.o
+*.info
+demo*
+reportdemo*
